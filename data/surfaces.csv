@@ -1,0 +1,14 @@
+date,surface,host,result
+2026-10-31,API,bbc.com,url_not_allowed
+2026-10-31,API,reddit.com,url_not_allowed
+2026-10-31,API,stackoverflow.com,url_not_allowed
+2026-10-31,API,vk.com,url_not_allowed
+2026-10-31,desktop app,bbc.com,SITE_BLOCKED
+2026-10-31,desktop app,reddit.com,SITE_BLOCKED
+2026-10-31,desktop app,stackoverflow.com,SITE_BLOCKED
+2026-10-31,desktop app,vk.com,SITE_BLOCKED
+2026-10-31,claude.ai,bbc.com,SITE_BLOCKED
+2026-10-31,claude.ai,reddit.com,SITE_BLOCKED
+2026-10-31,claude.ai,stackoverflow.com,SITE_BLOCKED
+2026-10-31,claude.ai,vk.com,SITE_BLOCKED
+2026-10-31,claude.ai,turczynski.pl (path disallowed in robots.txt),ROBOTS_DISALLOWED

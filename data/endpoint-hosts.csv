@@ -1,0 +1,5 @@
+date,domain,can_fetch_claude_ai,can_fetch_api_anthropic_com
+2026-10-31,bbc.com,false,false
+2026-10-31,thepiratebay.org,false,false
+2026-10-31,pornhub.org,true,true
+2026-10-31,cnn.com,true,true

@@ -1,0 +1,22 @@
+date,host,check_on,check_off
+2026-11-28,thepiratebay.org,refused by the check,page
+2026-12-01,francetvinfo.fr,refused by the check,redirect
+2026-12-01,www.desertsun.com,refused by the check,http 402
+2026-12-01,www.hs.fi,refused by the check,page
+2026-12-01,www.sudinfo.be,refused by the check,page
+2026-12-04,ahmedabadmirror.com,refused by the check,timeout
+2026-12-04,arstechnica.com,refused by the check,page
+2026-12-04,inyourarea.co.uk,refused by the check,page
+2026-12-04,redd.it,refused by the check,redirect
+2026-12-04,sportingnews.com,refused by the check,page
+2026-12-04,stackoverflow.com,refused by the check,http 402
+2026-12-04,ux.mansfieldnewsjournal.com,refused by the check,redirect
+2026-12-04,vk.com,refused by the check,redirect
+2026-12-04,www.bbc.com,refused by the check,page
+2026-12-04,www.femina.fr,refused by the check,page
+2026-12-04,www.hnonline.sk,refused by the check,page
+2026-12-04,www.htrnews.com,refused by the check,http 402
+2026-12-04,www.laopiniondemurcia.es,refused by the check,page
+2026-12-04,www.lne.es,refused by the check,page
+2026-12-04,www.mdr.de,refused by the check,page
+2026-12-04,www.reddit.com,refused by the check,page

@@ -1,0 +1,13 @@
+start_host,target_host,start_can_fetch,target_can_fetch,first_call,second_call
+www.laprovince.be,www.sudinfo.be,true,false,redirect returned,refused by the check
+southernstandard.com,www.herald-citizen.com,true,false,redirect returned,refused by the check
+whitsundaytimes.com.au,www.couriermail.com.au,true,false,redirect returned,refused by the check
+www.mydesert.com,www.desertsun.com,true,false,redirect returned,refused by the check
+in-cyprus.com,in-cyprus.philenews.com,true,false,redirect returned,refused by the check
+www.bolswardsnieuwsblad.nl,www.lc.nl,true,false,redirect returned,refused by the check
+www.wanbao.com.sg,www.zaobao.com.sg,true,false,redirect returned,refused by the check
+lakecountrynow.com,www.jsonline.com,true,false,redirect returned,refused by the check
+ngnews.ca,www.saltwire.com,true,false,redirect returned,refused by the check
+www.milfordmirror.com,www.ctinsider.com,true,false,redirect returned,refused by the check
+www.aboutstark.com,www.cantonrep.com,true,false,redirect returned,refused by the check
+www.winsfordguardian.co.uk,www.northwichguardian.co.uk,true,false,redirect returned,refused by the check
